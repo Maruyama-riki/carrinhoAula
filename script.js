@@ -1,8 +1,8 @@
 const produtos = [
-    { id: 1, nome: "Cubo", preco: 3000 },
-    { id: 2, nome: "Console", preco: 200 },
-    { id: 3, nome: "Mickey", preco: 1999 },
-    { id: 4, nome: "Derrame", preco: 67 }
+    { id: 1, nome: "Cubo", preco: 3 },
+    { id: 2, nome: "Garrafa", preco: 200 },
+    { id: 3, nome: "cadeira", preco: 1 },
+    { id: 4, nome: "rtx 5090", preco: 67 }
 ];
 
 let carrinho = [];
@@ -111,12 +111,11 @@ function renderizarCarrinho() {
     totalElemento.textContent = carrinho.length > 0 ? "Total: R$ " + somaTotal.toFixed(2) : "";
 }
 
-// Botões do HTML fixos
+
 document.getElementById("limpar").addEventListener("click", limparCarrinho);
 document.getElementById("comprar").addEventListener("click", comprar);
 
-// Botões "Mais", "Menos" e "Remover" do HTML original
-// (foram mantidos mas agora funcionam sobre o último item do carrinho como exemplo)
+
 document.getElementById("aumentar").addEventListener("click", () => {
     if (carrinho.length > 0) mudarQuantidade(carrinho[carrinho.length - 1].id, 1);
 });
